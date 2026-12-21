@@ -1,0 +1,20 @@
+name: scrna
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.12
+  - pip
+  - jupyterlab
+  - ipykernel
+  - pip:
+      - scanpy[leiden]==1.12.6
+      - anndata==0.13.5
+      - igraph==1.0.0
+      - umap-learn==0.6.1
+      - scikit-learn==1.8.0
+      - numpy
+      - pandas
+      - matplotlib
+      - seaborn>=0.13
