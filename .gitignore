@@ -1,0 +1,15 @@
+# Downloaded and processed datasets
+/data/
+*.h5ad
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+Untitled*.ipynb
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Operating system files
+.DS_Store
+Thumbs.db
